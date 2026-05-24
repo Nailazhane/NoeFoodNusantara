@@ -1,0 +1,62 @@
+
+body {
+    background-color: #fcf9f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+    color: #333;
+}
+
+.btn-kembali {
+    color: #3a6073;
+    transition: color 0.2s ease-in-out;
+}
+
+.btn-kembali:hover {
+    color: #16354d;
+}
+
+.card-paket {
+    border-top: 5px solid #3a6073 !important; 
+}
+
+.tag-kategori {
+    background-color: #e3f2fd;
+    color: #3a6073;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.icon-lingkaran {
+    background-color: #f4f8ff; 
+    width: 60px;
+    height: 60px;
+    border: 1px solid #e3f2fd;
+}
+
+.icon-lingkaran i {
+    font-size: 28px;
+    color: #3a6073;
+}
+
+.seksi-judul {
+    color: #16354d;
+    font-size: 1.1rem;
+}
+
+.border-dashed {
+    border-bottom: 1px dashed #e8e8e8 !important;
+}
+
+.list-kustom .list-group-item {
+    font-size: 0.95rem;
+    color: #555;
+    line-height: 1.6;
+    padding-top: 14px;
+    padding-bottom: 14px;
+}
+
+.list-kustom li::before {
+    content: "✓ ";
+    color: #3a6073;
+    font-weight: bold;
+    margin-right: 8px;
+}

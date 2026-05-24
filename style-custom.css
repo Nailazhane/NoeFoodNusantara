@@ -1,0 +1,43 @@
+
+body {
+    background-color: #fcf9f5;
+    font-family: 'Segoe UI', Roboto, sans-serif;
+}
+
+.btn-kembali {
+    color: #8c6239;
+    transition: color 0.2s ease-in-out;
+}
+.btn-kembali:hover {
+    color: #d4a373;
+}
+
+.tag-kategori {
+    background-color: #fefae0;
+    color: #dda15e;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+
+.nomor-lingkaran {
+    background-color: #dda15e; 
+    width: 32px;
+    height: 32px;
+    font-size: 0.9rem;
+}
+
+.judul-seksi {
+    color: #8c6239;
+    font-size: 1.15rem;
+}
+
+.border-dashed {
+    border-bottom: 1px dashed #f0e6df !important;
+}
+
+.list-bahan li::before {
+    content: "• ";
+    color: #dda15e;
+    font-weight: bold;
+    margin-right: 8px;
+}
